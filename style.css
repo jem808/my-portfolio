@@ -37,3 +37,11 @@ nav a {
   color: #0e52c0;
   text-decoration: none;
 }
+
+.card {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+  background-color: #ffffff;
+}
