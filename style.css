@@ -27,3 +27,13 @@ ul {
   list-style-type: disc;
   padding-left: 20px;
 }
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 12px;
+}
+nav a {
+  color: #0e52c0;
+  text-decoration: none;
+}
