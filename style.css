@@ -1,3 +1,4 @@
+/* ===== ზოგადი ===== */
 * {
   margin: 0;
   padding: 0;
@@ -11,33 +12,41 @@ body {
   background-color: #f8fafc;
 }
 
-main {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 20px;
-}
 h1 {
-    text-align: center;
-    color: #0e52c0; 
+  text-align: center;
+  color: #0e52c0;
 }
-section {
-  margin-bottom: 32px;
-}
+
 ul {
   list-style-type: disc;
   padding-left: 20px;
 }
+
+/* ===== ნავიგაცია ===== */
 nav {
   display: flex;
   justify-content: center;
   gap: 24px;
   padding: 12px;
 }
+
 nav a {
   color: #0e52c0;
   text-decoration: none;
 }
 
+/* ===== სექციები ===== */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+/* ===== ბარათები ===== */
 .card {
   border: 1px solid #cbd5e1;
   border-radius: 8px;
