@@ -54,3 +54,8 @@ section {
   margin-top: 16px;
   background-color: #ffffff;
 }
+
+.card:hover {
+  border-color: #0e52c0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
